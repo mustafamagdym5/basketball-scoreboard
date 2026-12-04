@@ -83,3 +83,7 @@ button:hover {
     border: none;
     background-color: #e1e0e0;
 }
+
+#restart-btn {
+    font-size: 2rem;
+}
